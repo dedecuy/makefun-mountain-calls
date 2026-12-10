@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls - an ASCII roguelike</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0b1020; color: #e8ecf8; font-family: ui-monospace, Menlo, Consolas, monospace;
+         width: 1280px; height: 480px; overflow: hidden; padding: 6px 10px; }
+  #title { font-size: 17px; font-weight: bold; color: #ffd75e; white-space: nowrap; }
+  #strip { font-size: 14px; color: #8fd0ff; white-space: nowrap; margin: 1px 0 4px; }
+  #main { display: flex; gap: 10px; }
+  #map { font-size: 16.5px; line-height: 17.5px; letter-spacing: 1.5px; background: #101830;
+         border: 2px solid #35508a; padding: 4px 6px; white-space: pre; }
+  #panels { width: 438px; font-size: 13px; line-height: 1.28; }
+  .sec { border-left: 4px solid #35508a; padding: 2px 0 2px 7px; margin-bottom: 5px; }
+  .sec-title { font-weight: bold; color: #ffd75e; font-size: 13px; letter-spacing: .4px; }
+  .quest { border-color: #ffd75e; } .choices { border-color: #ff5e5e; background: #2a1220; }
+  .choices .sec-title { color: #ff8a8a; } .intents { border-color: #ff8a3c; }
+  .changed { border-color: #b48cff; } .outcome { border-color: #5eff8a; background: #0e2417; }
+  .gear-panel { border-color: #5effc8; }
+  #footer { font-size: 12.5px; color: #aebadd; margin-top: 4px; white-space: nowrap; }
+  #controls { color: #8fd0ff; }
+  .rock { color: #5a6a94; } .pine { color: #2e9e5b; } .floor { color: #3d4a70; }
+  .ice { color: #aee6ff; } .scree { color: #c9a86a; } .ledge { color: #ff9d5c; }
+  .water { color: #4c9aff; } .gate { color: #ffd75e; font-weight: bold; }
+  .rubble { color: #b48cff; font-weight: bold; } .relic, .idol { color: #ffe95e; font-weight: bold; }
+  .exit { color: #5eff8a; font-weight: bold; } .gear { color: #5effc8; font-weight: bold; }
+  .foe { color: #ff5e5e; font-weight: bold; } .foe-stunned { color: #8a8a9e; }
+  .player { color: #ffffff; font-weight: bold; background: #35508a; }
+  .danger { background: #6e1423; }
+</style>
+</head>
+<body>
+  <div id="title">WHEN THE MOUNTAIN CALLS</div>
+  <div id="strip"></div>
+  <div id="main"><pre id="map"></pre><div id="panels"></div></div>
+  <div id="footer"><span id="controls"></span><br>
+  Legend: @ you w wolf R ram W wraith c crow B beast ! gear + gate ~ ice : scree / ledge = water % rubble &lt;&gt; exits | Original ASCII art, no external assets.</div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
